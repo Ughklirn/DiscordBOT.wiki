@@ -3,10 +3,10 @@
 Im Verzeichnis der JAR-Datei müssen 4 Textdokumente vorhanden sein.
 
 Diese 4 Textdateien sind:
-> key.txt
-> clans.txt
-> games.txt
-> tchannel_music.txt
+* key.txt
+* clans.txt
+* games.txt
+* tchannel_music.txt
 
 # Beschreibung
 
